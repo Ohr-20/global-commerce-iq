@@ -1,0 +1,443 @@
+{
+  "source_file": "ecommerce_dataset_+1m.csv",
+  "rows": 1000123,
+  "columns_count": 62,
+  "duplicate_rows": 0,
+  "cardinality_note": "Exact up to 10,000 distinct values; higher cardinality is capped.",
+  "columns": [
+    {
+      "name": "order_id",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "order_date",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "order_year",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 3
+    },
+    {
+      "name": "order_month",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 12
+    },
+    {
+      "name": "order_day",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 31
+    },
+    {
+      "name": "order_hour",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 24
+    },
+    {
+      "name": "order_minute",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 60
+    },
+    {
+      "name": "order_second",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 60
+    },
+    {
+      "name": "is_weekend",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 2
+    },
+    {
+      "name": "order_status",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 5
+    },
+    {
+      "name": "return_reason",
+      "dtype_observed": "str",
+      "missing_count": 900244,
+      "missing_pct": 90.013,
+      "cardinality": 5
+    },
+    {
+      "name": "customer_id",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "customer_name",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "gender",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 2
+    },
+    {
+      "name": "age",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 58
+    },
+    {
+      "name": "customer_segment",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 3
+    },
+    {
+      "name": "country",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 10
+    },
+    {
+      "name": "city",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 50
+    },
+    {
+      "name": "customer_loyalty_score",
+      "dtype_observed": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 1001
+    },
+    {
+      "name": "total_orders_by_customer",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 50
+    },
+    {
+      "name": "account_creation_date",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 1826
+    },
+    {
+      "name": "product_id",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "product_name",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 48
+    },
+    {
+      "name": "category",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 5
+    },
+    {
+      "name": "sub_category",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 22
+    },
+    {
+      "name": "brand",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 20
+    },
+    {
+      "name": "product_rating_avg",
+      "dtype_observed": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 21
+    },
+    {
+      "name": "product_reviews_count",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "stock_quantity",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 1001
+    },
+    {
+      "name": "unit_price_usd",
+      "dtype_observed": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "quantity",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 5
+    },
+    {
+      "name": "discount_percent",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 6
+    },
+    {
+      "name": "discount_amount_usd",
+      "dtype_observed": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "total_price_usd",
+      "dtype_observed": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "cost_usd",
+      "dtype_observed": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "profit_usd",
+      "dtype_observed": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "tax_usd",
+      "dtype_observed": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "currency",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 1
+    },
+    {
+      "name": "payment_method",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 5
+    },
+    {
+      "name": "payment_status",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 3
+    },
+    {
+      "name": "installment_plan",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 2
+    },
+    {
+      "name": "shipping_method",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 4
+    },
+    {
+      "name": "shipping_cost_usd",
+      "dtype_observed": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 2501
+    },
+    {
+      "name": "delivery_days",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 14
+    },
+    {
+      "name": "shipping_country",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 10
+    },
+    {
+      "name": "warehouse_location",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 5
+    },
+    {
+      "name": "delivery_status",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 4
+    },
+    {
+      "name": "rating",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 5
+    },
+    {
+      "name": "review_sentiment",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 3
+    },
+    {
+      "name": "customer_feedback",
+      "dtype_observed": "str",
+      "missing_count": 199617,
+      "missing_pct": 19.959,
+      "cardinality": 8
+    },
+    {
+      "name": "coupon_used",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 2
+    },
+    {
+      "name": "coupon_code",
+      "dtype_observed": "str",
+      "missing_count": 500083,
+      "missing_pct": 50.002,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "campaign_source",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 6
+    },
+    {
+      "name": "device_type",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 3
+    },
+    {
+      "name": "traffic_source",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 5
+    },
+    {
+      "name": "session_duration_minutes",
+      "dtype_observed": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 591
+    },
+    {
+      "name": "pages_visited",
+      "dtype_observed": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 20
+    },
+    {
+      "name": "abandoned_cart_before",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 2
+    },
+    {
+      "name": "fraud_risk_score",
+      "dtype_observed": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 1001
+    },
+    {
+      "name": "profit_margin_percent",
+      "dtype_observed": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": ">10,000"
+    },
+    {
+      "name": "order_priority",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 3
+    },
+    {
+      "name": "support_ticket_created",
+      "dtype_observed": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "cardinality": 2
+    }
+  ]
+}

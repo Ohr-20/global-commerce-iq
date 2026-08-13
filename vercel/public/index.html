@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="GlobalCommerceIQ turns one million international orders into explainable forecasts, risk signals, and recommended actions.">
+  <title>GlobalCommerceIQ — Decision Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview"><span class="mark">G</span><span>GlobalCommerce<span>IQ</span></span></a>
+      <nav aria-label="Primary navigation">
+        <button class="nav-item active" data-view="overview"><span>01</span>Command center</button>
+        <button class="nav-item" data-view="profit"><span>02</span>Profit intelligence</button>
+        <button class="nav-item" data-view="risk"><span>03</span>Risk signals</button>
+        <button class="nav-item" data-view="forecast"><span>04</span>Demand outlook</button>
+        <button class="nav-item" data-view="methodology"><span>05</span>Model evidence</button>
+      </nav>
+      <div class="sidebar-footer">
+        <span class="status"><i></i> Intelligence online</span>
+        <p>Model context · Sol</p>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div><p class="eyebrow">International commerce intelligence</p><h1 id="page-title">Command center</h1></div>
+        <div class="header-actions"><span class="date-range" id="date-range">Loading…</span><button id="refresh" class="icon-button" aria-label="Refresh data">↻</button></div>
+      </header>
+
+      <section id="loading" class="loading"><div class="loader"></div><p>Reading decision intelligence…</p></section>
+      <section id="error" class="error hidden"><h2>Intelligence unavailable</h2><p id="error-message"></p><button onclick="location.reload()">Try again</button></section>
+
+      <div id="content" class="hidden">
+        <section id="overview-view" class="view active">
+          <div class="hero-grid">
+            <article class="hero-card">
+              <div><p class="eyebrow lime">AI decision brief</p><h2>Know where profit is leaking—before the next trading cycle.</h2><p>GlobalCommerceIQ converts 1,000,123 international orders into prioritized actions grounded in margin, demand, fulfillment, and customer signals.</p></div>
+              <div class="hero-signal"><span>Top action</span><strong id="top-action">Loading recommendation…</strong></div>
+            </article>
+            <article class="copilot-card">
+              <div class="copilot-head"><div><p class="eyebrow">Decision copilot</p><h3>Ask the business</h3></div><span class="ai-badge">SOL</span></div>
+              <div id="copilot-answer" class="copilot-answer"><p>Ask a question or choose a prompt below.</p></div>
+              <form id="copilot-form"><input id="question" maxlength="300" placeholder="Why did profit change?" autocomplete="off"><button aria-label="Ask question">→</button></form>
+              <div class="prompt-list"><button>Which countries have the weakest margins?</button><button>What are the biggest business risks?</button><button>Which products should we promote?</button></div>
+            </article>
+          </div>
+
+          <div id="kpi-grid" class="kpi-grid"></div>
+          <div class="dashboard-grid">
+            <article class="panel chart-panel wide"><div class="panel-head"><div><p class="eyebrow">Commercial trajectory</p><h3>Revenue and profit</h3></div><span>Monthly · USD</span></div><div id="trend-chart" class="chart"></div></article>
+            <article class="panel"><div class="panel-head"><div><p class="eyebrow">Priority queue</p><h3>Recommended actions</h3></div><span id="action-count"></span></div><div id="recommendations" class="recommendations"></div></article>
+          </div>
+        </section>
+
+        <section id="profit-view" class="view">
+          <div class="section-intro"><div><p class="eyebrow">Profit intelligence</p><h2>Find scale that creates value.</h2></div><p>Compare markets, categories, and products by contribution—not vanity revenue.</p></div>
+          <div class="dashboard-grid"><article class="panel"><div class="panel-head"><h3>Country performance</h3><span>Ranked by margin</span></div><div id="country-table" class="data-table"></div></article><article class="panel"><div class="panel-head"><h3>Category economics</h3><span>Revenue · margin</span></div><div id="category-bars" class="bar-list"></div></article></div>
+          <article class="panel full"><div class="panel-head"><h3>Product portfolio</h3><span>Promotion and quality signals</span></div><div id="product-table" class="data-table"></div></article>
+        </section>
+
+        <section id="risk-view" class="view">
+          <div class="section-intro"><div><p class="eyebrow">Risk signals</p><h2>Focus attention where exposure compounds.</h2></div><p>Retention is a transparent benchmark; fulfillment and profit signals drive operational decisions.</p></div>
+          <div id="risk-cards" class="kpi-grid"></div>
+          <div class="dashboard-grid"><article class="panel"><div class="panel-head"><h3>Customer attention</h3><span>90-day inactivity benchmark</span></div><div id="customer-risk" class="bar-list"></div></article><article class="panel"><div class="panel-head"><h3>Fulfillment exposure</h3><span>Slowest lanes</span></div><div id="fulfillment-table" class="data-table"></div></article></div>
+        </section>
+
+        <section id="forecast-view" class="view">
+          <div class="section-intro"><div><p class="eyebrow">Demand outlook</p><h2>Prepare inventory before demand moves.</h2></div><p>Weekly category-country forecasts compared against the latest observed week.</p></div>
+          <article class="panel full"><div class="panel-head"><h3>Largest expected changes</h3><span>Next week</span></div><div id="forecast-table" class="data-table"></div></article>
+        </section>
+
+        <section id="methodology-view" class="view">
+          <div class="section-intro"><div><p class="eyebrow">Model evidence</p><h2>Transparent by design.</h2></div><p>Every score is framed by the evidence and limitations of a synthetic dataset.</p></div>
+          <div id="method-cards" class="method-grid"></div>
+          <article class="panel full"><div class="panel-head"><h3>Evaluation metrics</h3><span>Chronological holdout</span></div><div id="metrics" class="metrics-grid"></div></article>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
+

@@ -1,0 +1,462 @@
+{
+  "customer_inactivity": {
+    "target": "repeat within 90 days (deployed score shown as 1 - repeat probability)",
+    "chosen_model": "logistic_regression",
+    "rows_used": 250000,
+    "train_rows": 175000,
+    "validation_rows": 37500,
+    "test_rows": 37500,
+    "train_end": "2025-04-24T18:39:17.781228",
+    "validation_end": "2025-07-30T10:47:32.430270",
+    "models": {
+      "logistic_regression": {
+        "validation": {
+          "roc_auc": 0.4794,
+          "pr_auc": 0.008,
+          "recall_at_0_5": 0.4301,
+          "brier_score": 0.2472,
+          "top_decile_lift": 0.8244,
+          "positive_rate": 0.0074
+        },
+        "test": {
+          "roc_auc": 0.5318,
+          "pr_auc": 0.009,
+          "recall_at_0_5": 0.5037,
+          "brier_score": 0.2468,
+          "top_decile_lift": 1.5556,
+          "positive_rate": 0.0072
+        }
+      },
+      "gradient_boosting": {
+        "validation": {
+          "roc_auc": 0.4682,
+          "pr_auc": 0.0073,
+          "recall_at_0_5": 0.4588,
+          "brier_score": 0.2401,
+          "top_decile_lift": 0.7885,
+          "positive_rate": 0.0074
+        },
+        "test": {
+          "roc_auc": 0.5091,
+          "pr_auc": 0.0073,
+          "recall_at_0_5": 0.5037,
+          "brier_score": 0.2399,
+          "top_decile_lift": 1.0,
+          "positive_rate": 0.0072
+        }
+      }
+    },
+    "risk_segments": [
+      {
+        "customer_segment": "VIP",
+        "customers": 3785,
+        "avg_inactivity_risk": 0.5265,
+        "revenue_at_risk": 1525822.71
+      },
+      {
+        "customer_segment": "Regular",
+        "customers": 22464,
+        "avg_inactivity_risk": 0.5098,
+        "revenue_at_risk": 9039644.62
+      },
+      {
+        "customer_segment": "Premium",
+        "customers": 11251,
+        "avg_inactivity_risk": 0.4899,
+        "revenue_at_risk": 4548222.88
+      }
+    ],
+    "limitation": "Identifiers are almost unique and repeat behavior is extremely rare. Metrics are reported honestly; this model is a benchmark, not a production retention model."
+  },
+  "demand_forecast": {
+    "grain": "weekly orders by country and category",
+    "last_complete_week": "2026-01-26T00:00:00",
+    "train_end": "2025-07-07T00:00:00",
+    "validation_end": "2025-10-20T00:00:00",
+    "train_rows": 3400,
+    "validation_rows": 750,
+    "test_rows": 700,
+    "metrics": {
+      "seasonal_lag4_baseline": {
+        "validation": {
+          "mae": 16.58,
+          "rmse": 20.487,
+          "wape": 8.629,
+          "bias_pct": -0.127
+        },
+        "test": {
+          "mae": 15.964,
+          "rmse": 20.028,
+          "wape": 8.316,
+          "bias_pct": -0.086
+        }
+      },
+      "gradient_boosting": {
+        "validation": {
+          "mae": 11.549,
+          "rmse": 14.474,
+          "wape": 6.011,
+          "bias_pct": -0.485
+        },
+        "test": {
+          "mae": 11.69,
+          "rmse": 14.595,
+          "wape": 6.089,
+          "bias_pct": -0.474
+        }
+      }
+    },
+    "next_week_forecasts": [
+      {
+        "country": "Canada",
+        "category": "Sports",
+        "demand": 160,
+        "forecast": 191.22,
+        "change_pct": 19.51
+      },
+      {
+        "country": "Spain",
+        "category": "Home",
+        "demand": 170,
+        "forecast": 192.35,
+        "change_pct": 13.15
+      },
+      {
+        "country": "Germany",
+        "category": "Electronics",
+        "demand": 176,
+        "forecast": 198.51,
+        "change_pct": 12.79
+      },
+      {
+        "country": "Italy",
+        "category": "Electronics",
+        "demand": 169,
+        "forecast": 190.35,
+        "change_pct": 12.63
+      },
+      {
+        "country": "Netherlands",
+        "category": "Clothing",
+        "demand": 174,
+        "forecast": 194.1,
+        "change_pct": 11.55
+      },
+      {
+        "country": "Germany",
+        "category": "Clothing",
+        "demand": 176,
+        "forecast": 194.13,
+        "change_pct": 10.3
+      },
+      {
+        "country": "Australia",
+        "category": "Home",
+        "demand": 177,
+        "forecast": 194.5,
+        "change_pct": 9.88
+      },
+      {
+        "country": "Netherlands",
+        "category": "Electronics",
+        "demand": 176,
+        "forecast": 192.41,
+        "change_pct": 9.33
+      },
+      {
+        "country": "Spain",
+        "category": "Health",
+        "demand": 175,
+        "forecast": 191.12,
+        "change_pct": 9.21
+      },
+      {
+        "country": "United Kingdom",
+        "category": "Clothing",
+        "demand": 178,
+        "forecast": 193.85,
+        "change_pct": 8.9
+      },
+      {
+        "country": "Belgium",
+        "category": "Health",
+        "demand": 180,
+        "forecast": 194.97,
+        "change_pct": 8.32
+      },
+      {
+        "country": "Germany",
+        "category": "Health",
+        "demand": 180,
+        "forecast": 194.48,
+        "change_pct": 8.04
+      },
+      {
+        "country": "Canada",
+        "category": "Clothing",
+        "demand": 181,
+        "forecast": 192.62,
+        "change_pct": 6.42
+      },
+      {
+        "country": "United Kingdom",
+        "category": "Electronics",
+        "demand": 180,
+        "forecast": 189.27,
+        "change_pct": 5.15
+      },
+      {
+        "country": "United Kingdom",
+        "category": "Health",
+        "demand": 182,
+        "forecast": 191.34,
+        "change_pct": 5.13
+      },
+      {
+        "country": "France",
+        "category": "Health",
+        "demand": 184,
+        "forecast": 193.38,
+        "change_pct": 5.1
+      },
+      {
+        "country": "Australia",
+        "category": "Sports",
+        "demand": 180,
+        "forecast": 189.17,
+        "change_pct": 5.09
+      },
+      {
+        "country": "Italy",
+        "category": "Clothing",
+        "demand": 189,
+        "forecast": 196.97,
+        "change_pct": 4.22
+      },
+      {
+        "country": "United Kingdom",
+        "category": "Sports",
+        "demand": 186,
+        "forecast": 193.3,
+        "change_pct": 3.92
+      },
+      {
+        "country": "France",
+        "category": "Clothing",
+        "demand": 193,
+        "forecast": 198.4,
+        "change_pct": 2.8
+      },
+      {
+        "country": "United States",
+        "category": "Health",
+        "demand": 188,
+        "forecast": 192.83,
+        "change_pct": 2.57
+      },
+      {
+        "country": "Belgium",
+        "category": "Clothing",
+        "demand": 187,
+        "forecast": 191.7,
+        "change_pct": 2.51
+      },
+      {
+        "country": "Netherlands",
+        "category": "Sports",
+        "demand": 186,
+        "forecast": 190.65,
+        "change_pct": 2.5
+      },
+      {
+        "country": "United States",
+        "category": "Home",
+        "demand": 184,
+        "forecast": 188.3,
+        "change_pct": 2.34
+      },
+      {
+        "country": "Italy",
+        "category": "Health",
+        "demand": 195,
+        "forecast": 199.38,
+        "change_pct": 2.25
+      },
+      {
+        "country": "Netherlands",
+        "category": "Health",
+        "demand": 186,
+        "forecast": 189.2,
+        "change_pct": 1.72
+      },
+      {
+        "country": "France",
+        "category": "Home",
+        "demand": 191,
+        "forecast": 193.89,
+        "change_pct": 1.52
+      },
+      {
+        "country": "Germany",
+        "category": "Sports",
+        "demand": 196,
+        "forecast": 196.44,
+        "change_pct": 0.22
+      },
+      {
+        "country": "Spain",
+        "category": "Sports",
+        "demand": 191,
+        "forecast": 190.71,
+        "change_pct": -0.15
+      },
+      {
+        "country": "United States",
+        "category": "Clothing",
+        "demand": 191,
+        "forecast": 189.98,
+        "change_pct": -0.54
+      },
+      {
+        "country": "Belgium",
+        "category": "Home",
+        "demand": 199,
+        "forecast": 195.33,
+        "change_pct": -1.84
+      },
+      {
+        "country": "Australia",
+        "category": "Clothing",
+        "demand": 204,
+        "forecast": 199.6,
+        "change_pct": -2.16
+      },
+      {
+        "country": "Italy",
+        "category": "Sports",
+        "demand": 201,
+        "forecast": 196.37,
+        "change_pct": -2.3
+      },
+      {
+        "country": "Germany",
+        "category": "Home",
+        "demand": 198,
+        "forecast": 190.37,
+        "change_pct": -3.85
+      },
+      {
+        "country": "United States",
+        "category": "Electronics",
+        "demand": 199,
+        "forecast": 190.63,
+        "change_pct": -4.2
+      },
+      {
+        "country": "Spain",
+        "category": "Electronics",
+        "demand": 201,
+        "forecast": 189.47,
+        "change_pct": -5.73
+      },
+      {
+        "country": "France",
+        "category": "Sports",
+        "demand": 206,
+        "forecast": 193.7,
+        "change_pct": -5.97
+      },
+      {
+        "country": "France",
+        "category": "Electronics",
+        "demand": 214,
+        "forecast": 199.92,
+        "change_pct": -6.58
+      },
+      {
+        "country": "Canada",
+        "category": "Electronics",
+        "demand": 195,
+        "forecast": 182.04,
+        "change_pct": -6.64
+      },
+      {
+        "country": "Belgium",
+        "category": "Sports",
+        "demand": 207,
+        "forecast": 192.13,
+        "change_pct": -7.18
+      },
+      {
+        "country": "Belgium",
+        "category": "Electronics",
+        "demand": 207,
+        "forecast": 191.89,
+        "change_pct": -7.3
+      },
+      {
+        "country": "United States",
+        "category": "Sports",
+        "demand": 207,
+        "forecast": 191.16,
+        "change_pct": -7.65
+      },
+      {
+        "country": "Australia",
+        "category": "Electronics",
+        "demand": 208,
+        "forecast": 191.43,
+        "change_pct": -7.97
+      },
+      {
+        "country": "Australia",
+        "category": "Health",
+        "demand": 210,
+        "forecast": 192.78,
+        "change_pct": -8.2
+      },
+      {
+        "country": "Canada",
+        "category": "Health",
+        "demand": 209,
+        "forecast": 189.87,
+        "change_pct": -9.15
+      },
+      {
+        "country": "Spain",
+        "category": "Clothing",
+        "demand": 208,
+        "forecast": 187.58,
+        "change_pct": -9.82
+      },
+      {
+        "country": "Italy",
+        "category": "Home",
+        "demand": 217,
+        "forecast": 193.57,
+        "change_pct": -10.8
+      },
+      {
+        "country": "Canada",
+        "category": "Home",
+        "demand": 216,
+        "forecast": 192.36,
+        "change_pct": -10.94
+      },
+      {
+        "country": "United Kingdom",
+        "category": "Home",
+        "demand": 223,
+        "forecast": 188.48,
+        "change_pct": -15.48
+      },
+      {
+        "country": "Netherlands",
+        "category": "Home",
+        "demand": 228,
+        "forecast": 191.23,
+        "change_pct": -16.13
+      }
+    ]
+  }
+}

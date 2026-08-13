@@ -1,0 +1,148 @@
+{
+  "invalid_records": {
+    "order_date_missing": 0,
+    "negative_total_price": 0,
+    "negative_quantity": 0,
+    "discount_outside_0_100": 0,
+    "delivery_days_negative": 0,
+    "profit_formula_mismatch_gt_1_cent": 0,
+    "discount_formula_mismatch_gt_2_cents": 0,
+    "shipping_country_mismatch": 0
+  },
+  "iqr_outliers": {
+    "age": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "customer_loyalty_score": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "total_orders_by_customer": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "product_rating_avg": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "product_reviews_count": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "stock_quantity": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "unit_price_usd": {
+      "count": 47098,
+      "pct": 4.709
+    },
+    "quantity": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "discount_percent": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "discount_amount_usd": {
+      "count": 72178,
+      "pct": 7.217
+    },
+    "total_price_usd": {
+      "count": 49298,
+      "pct": 4.929
+    },
+    "cost_usd": {
+      "count": 50697,
+      "pct": 5.069
+    },
+    "profit_usd": {
+      "count": 56873,
+      "pct": 5.687
+    },
+    "tax_usd": {
+      "count": 52700,
+      "pct": 5.269
+    },
+    "shipping_cost_usd": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "delivery_days": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "rating": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "session_duration_minutes": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "pages_visited": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "fraud_risk_score": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "profit_margin_percent": {
+      "count": 352,
+      "pct": 0.035
+    },
+    "quarter": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "weekday": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "week_of_year": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "month_sin": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "month_cos": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "account_age_days": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "is_returned": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "has_support_ticket": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "is_delivered": {
+      "count": 0,
+      "pct": 0.0
+    },
+    "high_fraud_signal": {
+      "count": 0,
+      "pct": 0.0
+    }
+  },
+  "leakage_review": {
+    "excluded_from_inactivity_model": [
+      "total_orders_by_customer (directly signals repeat behavior)",
+      "customer_id and order_id (identifiers)",
+      "profit_usd, cost_usd, discount_amount_usd (post-outcome arithmetic)",
+      "order_status and return_reason (post-order outcomes)"
+    ],
+    "fraud_risk_score_use": "Used only as an operational signal, never presented as observed fraud ground truth.",
+    "dataset_warning": "Customer and product identifiers are nearly unique; retention estimates are demonstrative and not production-valid."
+  }
+}

@@ -1,0 +1,1929 @@
+{
+  "product": "GlobalCommerceIQ",
+  "model_context": "Sol",
+  "generated_at": "2026-08-13T04:46:18.277951+00:00",
+  "overview": {
+    "rows": 1000123,
+    "orders": 991930,
+    "customers": 991945,
+    "countries": 10,
+    "revenue": 403285857.0,
+    "profit": 160946812.88,
+    "margin_pct": 39.91,
+    "return_rate": 9.99,
+    "support_rate": 49.98,
+    "avg_delivery_days": 7.51,
+    "date_start": "2024-02-03",
+    "date_end": "2026-02-02"
+  },
+  "monthly": [
+    {
+      "order_month_key": "2024-02",
+      "orders": 37048,
+      "revenue": 14902321.46,
+      "profit": 5952099.72,
+      "returns": 0.0983,
+      "margin_pct": 39.9408
+    },
+    {
+      "order_month_key": "2024-03",
+      "orders": 42701,
+      "revenue": 17139579.61,
+      "profit": 6843738.77,
+      "returns": 0.0983,
+      "margin_pct": 39.9294
+    },
+    {
+      "order_month_key": "2024-04",
+      "orders": 41395,
+      "revenue": 16743680.47,
+      "profit": 6688333.57,
+      "returns": 0.0989,
+      "margin_pct": 39.9454
+    },
+    {
+      "order_month_key": "2024-05",
+      "orders": 42680,
+      "revenue": 17203051.2,
+      "profit": 6869363.5,
+      "returns": 0.1007,
+      "margin_pct": 39.9311
+    },
+    {
+      "order_month_key": "2024-06",
+      "orders": 40745,
+      "revenue": 16440525.74,
+      "profit": 6545790.74,
+      "returns": 0.0981,
+      "margin_pct": 39.815
+    },
+    {
+      "order_month_key": "2024-07",
+      "orders": 42243,
+      "revenue": 17126328.29,
+      "profit": 6838993.45,
+      "returns": 0.1002,
+      "margin_pct": 39.9326
+    },
+    {
+      "order_month_key": "2024-08",
+      "orders": 42227,
+      "revenue": 17110666.73,
+      "profit": 6817602.89,
+      "returns": 0.1009,
+      "margin_pct": 39.8442
+    },
+    {
+      "order_month_key": "2024-09",
+      "orders": 41024,
+      "revenue": 16543616.19,
+      "profit": 6595456.54,
+      "returns": 0.1024,
+      "margin_pct": 39.8671
+    },
+    {
+      "order_month_key": "2024-10",
+      "orders": 42237,
+      "revenue": 17015130.5,
+      "profit": 6798343.14,
+      "returns": 0.0983,
+      "margin_pct": 39.9547
+    },
+    {
+      "order_month_key": "2024-11",
+      "orders": 40786,
+      "revenue": 16406544.24,
+      "profit": 6550731.72,
+      "returns": 0.1026,
+      "margin_pct": 39.9276
+    },
+    {
+      "order_month_key": "2024-12",
+      "orders": 42029,
+      "revenue": 16868733.5,
+      "profit": 6740121.12,
+      "returns": 0.0997,
+      "margin_pct": 39.9563
+    },
+    {
+      "order_month_key": "2025-01",
+      "orders": 42526,
+      "revenue": 17173772.94,
+      "profit": 6853496.27,
+      "returns": 0.1015,
+      "margin_pct": 39.9068
+    },
+    {
+      "order_month_key": "2025-02",
+      "orders": 38336,
+      "revenue": 15560048.44,
+      "profit": 6213416.51,
+      "returns": 0.1,
+      "margin_pct": 39.9319
+    },
+    {
+      "order_month_key": "2025-03",
+      "orders": 42350,
+      "revenue": 17046715.13,
+      "profit": 6790758.23,
+      "returns": 0.0998,
+      "margin_pct": 39.8362
+    },
+    {
+      "order_month_key": "2025-04",
+      "orders": 41011,
+      "revenue": 16599958.9,
+      "profit": 6628786.56,
+      "returns": 0.0987,
+      "margin_pct": 39.9325
+    },
+    {
+      "order_month_key": "2025-05",
+      "orders": 42391,
+      "revenue": 17079878.45,
+      "profit": 6810100.63,
+      "returns": 0.098,
+      "margin_pct": 39.8721
+    },
+    {
+      "order_month_key": "2025-06",
+      "orders": 40936,
+      "revenue": 16424721.19,
+      "profit": 6548606.05,
+      "returns": 0.0982,
+      "margin_pct": 39.8704
+    },
+    {
+      "order_month_key": "2025-07",
+      "orders": 42761,
+      "revenue": 17213160.49,
+      "profit": 6872402.51,
+      "returns": 0.1015,
+      "margin_pct": 39.9253
+    },
+    {
+      "order_month_key": "2025-08",
+      "orders": 42535,
+      "revenue": 17131879.82,
+      "profit": 6822382.44,
+      "returns": 0.0996,
+      "margin_pct": 39.8227
+    },
+    {
+      "order_month_key": "2025-09",
+      "orders": 40963,
+      "revenue": 16483631.16,
+      "profit": 6594268.04,
+      "returns": 0.0985,
+      "margin_pct": 40.0049
+    },
+    {
+      "order_month_key": "2025-10",
+      "orders": 42585,
+      "revenue": 17237914.96,
+      "profit": 6877609.8,
+      "returns": 0.0987,
+      "margin_pct": 39.8982
+    },
+    {
+      "order_month_key": "2025-11",
+      "orders": 40923,
+      "revenue": 16462436.11,
+      "profit": 6555926.42,
+      "returns": 0.1017,
+      "margin_pct": 39.8235
+    },
+    {
+      "order_month_key": "2025-12",
+      "orders": 42558,
+      "revenue": 17199521.36,
+      "profit": 6883749.21,
+      "returns": 0.1018,
+      "margin_pct": 40.0229
+    },
+    {
+      "order_month_key": "2026-01",
+      "orders": 42553,
+      "revenue": 17236381.33,
+      "profit": 6877851.01,
+      "returns": 0.1,
+      "margin_pct": 39.9031
+    },
+    {
+      "order_month_key": "2026-02",
+      "orders": 2284,
+      "revenue": 935658.79,
+      "profit": 376884.04,
+      "returns": 0.0989,
+      "margin_pct": 40.2801
+    }
+  ],
+  "countries": [
+    {
+      "country": "Netherlands",
+      "orders": 100456,
+      "revenue": 40545046.49,
+      "profit": 16195566.73,
+      "avg_discount": 8.5022,
+      "return_rate": 0.0995,
+      "support_rate": 0.5006,
+      "avg_delivery_days": 7.4943,
+      "avg_rating": 2.9945,
+      "high_fraud_signal_rate": 0.1995,
+      "margin_pct": 39.9446
+    },
+    {
+      "country": "Italy",
+      "orders": 99675,
+      "revenue": 40476034.0,
+      "profit": 16153075.45,
+      "avg_discount": 8.498,
+      "return_rate": 0.1001,
+      "support_rate": 0.5015,
+      "avg_delivery_days": 7.5349,
+      "avg_rating": 2.9988,
+      "high_fraud_signal_rate": 0.1995,
+      "margin_pct": 39.9078
+    },
+    {
+      "country": "Belgium",
+      "orders": 100268,
+      "revenue": 40416679.92,
+      "profit": 16142459.27,
+      "avg_discount": 8.4783,
+      "return_rate": 0.1004,
+      "support_rate": 0.4998,
+      "avg_delivery_days": 7.4902,
+      "avg_rating": 3.0014,
+      "high_fraud_signal_rate": 0.1966,
+      "margin_pct": 39.9401
+    },
+    {
+      "country": "Spain",
+      "orders": 99955,
+      "revenue": 40377289.51,
+      "profit": 16110442.29,
+      "avg_discount": 8.4956,
+      "return_rate": 0.0987,
+      "support_rate": 0.5009,
+      "avg_delivery_days": 7.4846,
+      "avg_rating": 3.0048,
+      "high_fraud_signal_rate": 0.1999,
+      "margin_pct": 39.8998
+    },
+    {
+      "country": "United Kingdom",
+      "orders": 99980,
+      "revenue": 40340497.42,
+      "profit": 16097071.63,
+      "avg_discount": 8.4926,
+      "return_rate": 0.1005,
+      "support_rate": 0.4999,
+      "avg_delivery_days": 7.5159,
+      "avg_rating": 3.0039,
+      "high_fraud_signal_rate": 0.1983,
+      "margin_pct": 39.903
+    },
+    {
+      "country": "United States",
+      "orders": 99668,
+      "revenue": 40236698.6,
+      "profit": 16085168.69,
+      "avg_discount": 8.4603,
+      "return_rate": 0.101,
+      "support_rate": 0.5008,
+      "avg_delivery_days": 7.5245,
+      "avg_rating": 3.0017,
+      "high_fraud_signal_rate": 0.1991,
+      "margin_pct": 39.9764
+    },
+    {
+      "country": "France",
+      "orders": 100069,
+      "revenue": 40230415.6,
+      "profit": 16066023.33,
+      "avg_discount": 8.5084,
+      "return_rate": 0.0984,
+      "support_rate": 0.4979,
+      "avg_delivery_days": 7.5035,
+      "avg_rating": 3.0028,
+      "high_fraud_signal_rate": 0.2014,
+      "margin_pct": 39.935
+    },
+    {
+      "country": "Australia",
+      "orders": 99698,
+      "revenue": 40331338.92,
+      "profit": 16065476.83,
+      "avg_discount": 8.4927,
+      "return_rate": 0.0992,
+      "support_rate": 0.5008,
+      "avg_delivery_days": 7.4917,
+      "avg_rating": 2.9905,
+      "high_fraud_signal_rate": 0.2007,
+      "margin_pct": 39.8337
+    },
+    {
+      "country": "Canada",
+      "orders": 99944,
+      "revenue": 40202793.18,
+      "profit": 16041071.68,
+      "avg_discount": 8.551,
+      "return_rate": 0.1006,
+      "support_rate": 0.4996,
+      "avg_delivery_days": 7.5227,
+      "avg_rating": 3.0026,
+      "high_fraud_signal_rate": 0.1987,
+      "margin_pct": 39.9004
+    },
+    {
+      "country": "Germany",
+      "orders": 99586,
+      "revenue": 40129063.36,
+      "profit": 15990456.98,
+      "avg_discount": 8.5213,
+      "return_rate": 0.1002,
+      "support_rate": 0.4965,
+      "avg_delivery_days": 7.5044,
+      "avg_rating": 2.9968,
+      "high_fraud_signal_rate": 0.2019,
+      "margin_pct": 39.8476
+    }
+  ],
+  "categories": [
+    {
+      "category": "Electronics",
+      "orders": 199714,
+      "revenue": 139865986.94,
+      "profit": 55844736.53,
+      "avg_discount": 8.5093,
+      "return_rate": 0.0984,
+      "support_rate": 0.4991,
+      "avg_delivery_days": 7.5022,
+      "avg_rating": 2.9999,
+      "high_fraud_signal_rate": 0.1995,
+      "margin_pct": 39.9273
+    },
+    {
+      "category": "Home",
+      "orders": 200226,
+      "revenue": 87828677.76,
+      "profit": 35003956.69,
+      "avg_discount": 8.5105,
+      "return_rate": 0.1001,
+      "support_rate": 0.4994,
+      "avg_delivery_days": 7.5087,
+      "avg_rating": 3.0025,
+      "high_fraud_signal_rate": 0.2,
+      "margin_pct": 39.8548
+    },
+    {
+      "category": "Sports",
+      "orders": 200064,
+      "revenue": 72917470.85,
+      "profit": 29120958.29,
+      "avg_discount": 8.486,
+      "return_rate": 0.1004,
+      "support_rate": 0.5002,
+      "avg_delivery_days": 7.5127,
+      "avg_rating": 3.0008,
+      "high_fraud_signal_rate": 0.1995,
+      "margin_pct": 39.9369
+    },
+    {
+      "category": "Health",
+      "orders": 199241,
+      "revenue": 57467925.55,
+      "profit": 22943819.41,
+      "avg_discount": 8.4876,
+      "return_rate": 0.1003,
+      "support_rate": 0.4993,
+      "avg_delivery_days": 7.4976,
+      "avg_rating": 2.9955,
+      "high_fraud_signal_rate": 0.2004,
+      "margin_pct": 39.9246
+    },
+    {
+      "category": "Clothing",
+      "orders": 199240,
+      "revenue": 45205795.9,
+      "profit": 18033341.96,
+      "avg_discount": 8.5068,
+      "return_rate": 0.1,
+      "support_rate": 0.5012,
+      "avg_delivery_days": 7.512,
+      "avg_rating": 3.0002,
+      "high_fraud_signal_rate": 0.1986,
+      "margin_pct": 39.8917
+    }
+  ],
+  "products": [
+    {
+      "product_name": "USB Hub 7-Port",
+      "orders": 16999,
+      "revenue": 11892381.23,
+      "profit": 4743313.47,
+      "avg_discount": 8.4393,
+      "return_rate": 0.0974,
+      "support_rate": 0.4988,
+      "avg_delivery_days": 7.5353,
+      "avg_rating": 2.9962,
+      "high_fraud_signal_rate": 0.1998,
+      "margin_pct": 39.8853
+    },
+    {
+      "product_name": "USB-C Fast Charger 65W",
+      "orders": 16701,
+      "revenue": 11834539.2,
+      "profit": 4727591.29,
+      "avg_discount": 8.5512,
+      "return_rate": 0.0975,
+      "support_rate": 0.5073,
+      "avg_delivery_days": 7.5461,
+      "avg_rating": 2.9971,
+      "high_fraud_signal_rate": 0.1927,
+      "margin_pct": 39.9474
+    },
+    {
+      "product_name": "Wireless Mouse 2.4GHz",
+      "orders": 16811,
+      "revenue": 11767809.72,
+      "profit": 4718340.55,
+      "avg_discount": 8.4881,
+      "return_rate": 0.0983,
+      "support_rate": 0.4957,
+      "avg_delivery_days": 7.5317,
+      "avg_rating": 3.0008,
+      "high_fraud_signal_rate": 0.1997,
+      "margin_pct": 40.0953
+    },
+    {
+      "product_name": "Gaming Mechanical Keyboard RGB",
+      "orders": 16794,
+      "revenue": 11769358.47,
+      "profit": 4700348.05,
+      "avg_discount": 8.5642,
+      "return_rate": 0.1001,
+      "support_rate": 0.4942,
+      "avg_delivery_days": 7.5216,
+      "avg_rating": 2.9893,
+      "high_fraud_signal_rate": 0.2005,
+      "margin_pct": 39.9372
+    },
+    {
+      "product_name": "Laptop Backpack Waterproof",
+      "orders": 16719,
+      "revenue": 11720156.74,
+      "profit": 4685830.3,
+      "avg_discount": 8.4579,
+      "return_rate": 0.0992,
+      "support_rate": 0.5007,
+      "avg_delivery_days": 7.5007,
+      "avg_rating": 3.0019,
+      "high_fraud_signal_rate": 0.202,
+      "margin_pct": 39.981
+    },
+    {
+      "product_name": "Phone Case Shockproof",
+      "orders": 16805,
+      "revenue": 11770252.07,
+      "profit": 4685377.62,
+      "avg_discount": 8.5347,
+      "return_rate": 0.1001,
+      "support_rate": 0.4967,
+      "avg_delivery_days": 7.4338,
+      "avg_rating": 3.0071,
+      "high_fraud_signal_rate": 0.1987,
+      "margin_pct": 39.8069
+    },
+    {
+      "product_name": "Wireless Bluetooth Earbuds",
+      "orders": 16700,
+      "revenue": 11675794.27,
+      "profit": 4670034.34,
+      "avg_discount": 8.4938,
+      "return_rate": 0.0969,
+      "support_rate": 0.5014,
+      "avg_delivery_days": 7.4653,
+      "avg_rating": 3.0028,
+      "high_fraud_signal_rate": 0.2023,
+      "margin_pct": 39.9976
+    },
+    {
+      "product_name": "Portable SSD 1TB",
+      "orders": 16511,
+      "revenue": 11590479.25,
+      "profit": 4627940.19,
+      "avg_discount": 8.6131,
+      "return_rate": 0.098,
+      "support_rate": 0.4987,
+      "avg_delivery_days": 7.5392,
+      "avg_rating": 2.9906,
+      "high_fraud_signal_rate": 0.203,
+      "margin_pct": 39.9288
+    },
+    {
+      "product_name": "Power Bank 20000mAh",
+      "orders": 16511,
+      "revenue": 11586999.51,
+      "profit": 4607910.72,
+      "avg_discount": 8.4784,
+      "return_rate": 0.0979,
+      "support_rate": 0.4992,
+      "avg_delivery_days": 7.4745,
+      "avg_rating": 3.0047,
+      "high_fraud_signal_rate": 0.2034,
+      "margin_pct": 39.7679
+    },
+    {
+      "product_name": "Smart Watch Series 8",
+      "orders": 16552,
+      "revenue": 11510607.85,
+      "profit": 4587274.02,
+      "avg_discount": 8.539,
+      "return_rate": 0.0964,
+      "support_rate": 0.4952,
+      "avg_delivery_days": 7.5025,
+      "avg_rating": 3.0104,
+      "high_fraud_signal_rate": 0.195,
+      "margin_pct": 39.8526
+    },
+    {
+      "product_name": "4K Webcam Pro",
+      "orders": 16496,
+      "revenue": 11428267.47,
+      "profit": 4567256.8,
+      "avg_discount": 8.4731,
+      "return_rate": 0.101,
+      "support_rate": 0.4957,
+      "avg_delivery_days": 7.5055,
+      "avg_rating": 3.0028,
+      "high_fraud_signal_rate": 0.1988,
+      "margin_pct": 39.9646
+    },
+    {
+      "product_name": "Screen Protector Tempered Glass",
+      "orders": 16398,
+      "revenue": 11319341.16,
+      "profit": 4523519.18,
+      "avg_discount": 8.4798,
+      "return_rate": 0.0986,
+      "support_rate": 0.5051,
+      "avg_delivery_days": 7.4691,
+      "avg_rating": 2.9954,
+      "high_fraud_signal_rate": 0.1978,
+      "margin_pct": 39.9627
+    },
+    {
+      "product_name": "LED Strip Lights 5m",
+      "orders": 22480,
+      "revenue": 9835343.64,
+      "profit": 3930620.45,
+      "avg_discount": 8.4448,
+      "return_rate": 0.1003,
+      "support_rate": 0.4961,
+      "avg_delivery_days": 7.4845,
+      "avg_rating": 3.0042,
+      "high_fraud_signal_rate": 0.2061,
+      "margin_pct": 39.9642
+    },
+    {
+      "product_name": "Storage Box Set",
+      "orders": 22322,
+      "revenue": 9830329.26,
+      "profit": 3920539.99,
+      "avg_discount": 8.5281,
+      "return_rate": 0.0989,
+      "support_rate": 0.4992,
+      "avg_delivery_days": 7.5733,
+      "avg_rating": 3.0095,
+      "high_fraud_signal_rate": 0.2009,
+      "margin_pct": 39.8821
+    },
+    {
+      "product_name": "Vacuum Robot Cleaner",
+      "orders": 22581,
+      "revenue": 9838535.98,
+      "profit": 3914478.27,
+      "avg_discount": 8.5493,
+      "return_rate": 0.1001,
+      "support_rate": 0.5029,
+      "avg_delivery_days": 7.4848,
+      "avg_rating": 3.01,
+      "high_fraud_signal_rate": 0.2026,
+      "margin_pct": 39.7872
+    },
+    {
+      "product_name": "Air Fryer 5L",
+      "orders": 22167,
+      "revenue": 9760168.4,
+      "profit": 3892657.63,
+      "avg_discount": 8.4801,
+      "return_rate": 0.1018,
+      "support_rate": 0.5008,
+      "avg_delivery_days": 7.465,
+      "avg_rating": 3.0156,
+      "high_fraud_signal_rate": 0.2006,
+      "margin_pct": 39.8831
+    },
+    {
+      "product_name": "Desk Lamp LED",
+      "orders": 22365,
+      "revenue": 9783683.04,
+      "profit": 3885820.92,
+      "avg_discount": 8.5445,
+      "return_rate": 0.0984,
+      "support_rate": 0.4995,
+      "avg_delivery_days": 7.5207,
+      "avg_rating": 2.991,
+      "high_fraud_signal_rate": 0.1946,
+      "margin_pct": 39.7174
+    },
+    {
+      "product_name": "Blender 1000W",
+      "orders": 22199,
+      "revenue": 9756136.71,
+      "profit": 3878443.76,
+      "avg_discount": 8.5912,
+      "return_rate": 0.1022,
+      "support_rate": 0.4985,
+      "avg_delivery_days": 7.5393,
+      "avg_rating": 2.9918,
+      "high_fraud_signal_rate": 0.2009,
+      "margin_pct": 39.7539
+    },
+    {
+      "product_name": "Bedsheet Set Cotton",
+      "orders": 22166,
+      "revenue": 9686087.61,
+      "profit": 3865181.33,
+      "avg_discount": 8.5081,
+      "return_rate": 0.097,
+      "support_rate": 0.5007,
+      "avg_delivery_days": 7.5078,
+      "avg_rating": 3.0051,
+      "high_fraud_signal_rate": 0.1972,
+      "margin_pct": 39.9045
+    },
+    {
+      "product_name": "Coffee Maker Automatic",
+      "orders": 22209,
+      "revenue": 9676518.66,
+      "profit": 3863785.2,
+      "avg_discount": 8.4969,
+      "return_rate": 0.101,
+      "support_rate": 0.5003,
+      "avg_delivery_days": 7.5022,
+      "avg_rating": 3.0049,
+      "high_fraud_signal_rate": 0.2041,
+      "margin_pct": 39.9295
+    },
+    {
+      "product_name": "Electric Toothbrush",
+      "orders": 22054,
+      "revenue": 9661874.46,
+      "profit": 3852429.14,
+      "avg_discount": 8.4504,
+      "return_rate": 0.1013,
+      "support_rate": 0.4966,
+      "avg_delivery_days": 7.501,
+      "avg_rating": 2.9904,
+      "high_fraud_signal_rate": 0.1926,
+      "margin_pct": 39.8725
+    },
+    {
+      "product_name": "Tennis Balls Pack",
+      "orders": 22437,
+      "revenue": 8244120.47,
+      "profit": 3293203.48,
+      "avg_discount": 8.5386,
+      "return_rate": 0.1022,
+      "support_rate": 0.5006,
+      "avg_delivery_days": 7.4778,
+      "avg_rating": 2.9937,
+      "high_fraud_signal_rate": 0.1975,
+      "margin_pct": 39.9461
+    },
+    {
+      "product_name": "Gym Gloves",
+      "orders": 22295,
+      "revenue": 8197523.06,
+      "profit": 3274799.14,
+      "avg_discount": 8.5004,
+      "return_rate": 0.0989,
+      "support_rate": 0.5038,
+      "avg_delivery_days": 7.5289,
+      "avg_rating": 3.0095,
+      "high_fraud_signal_rate": 0.2035,
+      "margin_pct": 39.9486
+    },
+    {
+      "product_name": "Water Bottle Insulated",
+      "orders": 22675,
+      "revenue": 8197404.56,
+      "profit": 3270977.71,
+      "avg_discount": 8.4759,
+      "return_rate": 0.0976,
+      "support_rate": 0.5013,
+      "avg_delivery_days": 7.5298,
+      "avg_rating": 3.0041,
+      "high_fraud_signal_rate": 0.1986,
+      "margin_pct": 39.9026
+    },
+    {
+      "product_name": "Treadmill Folding",
+      "orders": 22287,
+      "revenue": 8120578.13,
+      "profit": 3233298.69,
+      "avg_discount": 8.4596,
+      "return_rate": 0.0987,
+      "support_rate": 0.4979,
+      "avg_delivery_days": 7.5061,
+      "avg_rating": 2.9913,
+      "high_fraud_signal_rate": 0.1962,
+      "margin_pct": 39.8161
+    },
+    {
+      "product_name": "Dumbbells Set Adjustable",
+      "orders": 22232,
+      "revenue": 8062131.22,
+      "profit": 3233175.99,
+      "avg_discount": 8.4777,
+      "return_rate": 0.1039,
+      "support_rate": 0.5013,
+      "avg_delivery_days": 7.5377,
+      "avg_rating": 2.9918,
+      "high_fraud_signal_rate": 0.2054,
+      "margin_pct": 40.1032
+    },
+    {
+      "product_name": "Swimming Goggles",
+      "orders": 22148,
+      "revenue": 8063472.34,
+      "profit": 3224136.55,
+      "avg_discount": 8.4984,
+      "return_rate": 0.1018,
+      "support_rate": 0.5012,
+      "avg_delivery_days": 7.5275,
+      "avg_rating": 3.0082,
+      "high_fraud_signal_rate": 0.1958,
+      "margin_pct": 39.9845
+    },
+    {
+      "product_name": "Badminton Racket",
+      "orders": 22205,
+      "revenue": 8050554.34,
+      "profit": 3209739.25,
+      "avg_discount": 8.4615,
+      "return_rate": 0.1013,
+      "support_rate": 0.4948,
+      "avg_delivery_days": 7.5805,
+      "avg_rating": 3.0056,
+      "high_fraud_signal_rate": 0.1989,
+      "margin_pct": 39.8698
+    },
+    {
+      "product_name": "Exercise Ball",
+      "orders": 21933,
+      "revenue": 7997713.2,
+      "profit": 3203217.39,
+      "avg_discount": 8.4843,
+      "return_rate": 0.0999,
+      "support_rate": 0.5009,
+      "avg_delivery_days": 7.4718,
+      "avg_rating": 2.9983,
+      "high_fraud_signal_rate": 0.2004,
+      "margin_pct": 40.0517
+    },
+    {
+      "product_name": "Jump Rope Speed",
+      "orders": 22149,
+      "revenue": 7983973.53,
+      "profit": 3178410.09,
+      "avg_discount": 8.4773,
+      "return_rate": 0.0992,
+      "support_rate": 0.5003,
+      "avg_delivery_days": 7.4536,
+      "avg_rating": 3.0045,
+      "high_fraud_signal_rate": 0.1988,
+      "margin_pct": 39.8099
+    },
+    {
+      "product_name": "Foam Roller",
+      "orders": 22358,
+      "revenue": 6456340.78,
+      "profit": 2575883.51,
+      "avg_discount": 8.504,
+      "return_rate": 0.0984,
+      "support_rate": 0.5011,
+      "avg_delivery_days": 7.51,
+      "avg_rating": 2.9963,
+      "high_fraud_signal_rate": 0.2014,
+      "margin_pct": 39.897
+    },
+    {
+      "product_name": "Resistance Bands Set",
+      "orders": 22360,
+      "revenue": 6446000.54,
+      "profit": 2562860.06,
+      "avg_discount": 8.4539,
+      "return_rate": 0.099,
+      "support_rate": 0.4949,
+      "avg_delivery_days": 7.5122,
+      "avg_rating": 2.9926,
+      "high_fraud_signal_rate": 0.1997,
+      "margin_pct": 39.7589
+    },
+    {
+      "product_name": "Yoga Mat Non-Slip",
+      "orders": 22112,
+      "revenue": 6416743.23,
+      "profit": 2557615.37,
+      "avg_discount": 8.5058,
+      "return_rate": 0.1011,
+      "support_rate": 0.5014,
+      "avg_delivery_days": 7.45,
+      "avg_rating": 3.0084,
+      "high_fraud_signal_rate": 0.1986,
+      "margin_pct": 39.8585
+    },
+    {
+      "product_name": "Massage Gun Deep Tissue",
+      "orders": 22287,
+      "revenue": 6383397.15,
+      "profit": 2555068.82,
+      "avg_discount": 8.4788,
+      "return_rate": 0.0974,
+      "support_rate": 0.4991,
+      "avg_delivery_days": 7.4855,
+      "avg_rating": 2.9915,
+      "high_fraud_signal_rate": 0.2,
+      "margin_pct": 40.0268
+    },
+    {
+      "product_name": "Fitness Smart Band",
+      "orders": 22004,
+      "revenue": 6378222.01,
+      "profit": 2548400.63,
+      "avg_discount": 8.3969,
+      "return_rate": 0.1012,
+      "support_rate": 0.4991,
+      "avg_delivery_days": 7.5225,
+      "avg_rating": 2.9848,
+      "high_fraud_signal_rate": 0.2023,
+      "margin_pct": 39.9547
+    },
+    {
+      "product_name": "Digital Blood Pressure Monitor",
+      "orders": 22160,
+      "revenue": 6395422.16,
+      "profit": 2548250.2,
+      "avg_discount": 8.5768,
+      "return_rate": 0.0996,
+      "support_rate": 0.4933,
+      "avg_delivery_days": 7.4911,
+      "avg_rating": 2.9977,
+      "high_fraud_signal_rate": 0.2037,
+      "margin_pct": 39.8449
+    },
+    {
+      "product_name": "Digital Thermometer",
+      "orders": 22133,
+      "revenue": 6354220.76,
+      "profit": 2546044.96,
+      "avg_discount": 8.4673,
+      "return_rate": 0.1051,
+      "support_rate": 0.5013,
+      "avg_delivery_days": 7.5028,
+      "avg_rating": 2.9941,
+      "high_fraud_signal_rate": 0.1978,
+      "margin_pct": 40.0686
+    },
+    {
+      "product_name": "Protein Shaker Bottle",
+      "orders": 22098,
+      "revenue": 6337210.76,
+      "profit": 2534904.34,
+      "avg_discount": 8.5178,
+      "return_rate": 0.1016,
+      "support_rate": 0.501,
+      "avg_delivery_days": 7.4975,
+      "avg_rating": 2.9931,
+      "high_fraud_signal_rate": 0.2009,
+      "margin_pct": 40.0003
+    },
+    {
+      "product_name": "Vitamin C Tablets",
+      "orders": 22028,
+      "revenue": 6300368.16,
+      "profit": 2514791.52,
+      "avg_discount": 8.4868,
+      "return_rate": 0.0998,
+      "support_rate": 0.5023,
+      "avg_delivery_days": 7.5065,
+      "avg_rating": 3.0014,
+      "high_fraud_signal_rate": 0.199,
+      "margin_pct": 39.915
+    },
+    {
+      "product_name": "Cotton T-Shirt Pack",
+      "orders": 22332,
+      "revenue": 5086944.63,
+      "profit": 2021655.68,
+      "avg_discount": 8.6551,
+      "return_rate": 0.0989,
+      "support_rate": 0.5004,
+      "avg_delivery_days": 7.4795,
+      "avg_rating": 3.0068,
+      "high_fraud_signal_rate": 0.1978,
+      "margin_pct": 39.742
+    },
+    {
+      "product_name": "Hooded Sweatshirt",
+      "orders": 22260,
+      "revenue": 5052368.92,
+      "profit": 2019107.51,
+      "avg_discount": 8.4729,
+      "return_rate": 0.1002,
+      "support_rate": 0.5023,
+      "avg_delivery_days": 7.5142,
+      "avg_rating": 2.9963,
+      "high_fraud_signal_rate": 0.1968,
+      "margin_pct": 39.9636
+    },
+    {
+      "product_name": "Yoga Pants Leggings",
+      "orders": 22285,
+      "revenue": 5029415.4,
+      "profit": 2010185.53,
+      "avg_discount": 8.5087,
+      "return_rate": 0.0989,
+      "support_rate": 0.4993,
+      "avg_delivery_days": 7.5469,
+      "avg_rating": 2.9945,
+      "high_fraud_signal_rate": 0.2014,
+      "margin_pct": 39.9686
+    },
+    {
+      "product_name": "Sports Bra High Impact",
+      "orders": 22172,
+      "revenue": 5022349.53,
+      "profit": 2008899.74,
+      "avg_discount": 8.4329,
+      "return_rate": 0.1011,
+      "support_rate": 0.5009,
+      "avg_delivery_days": 7.5165,
+      "avg_rating": 2.9992,
+      "high_fraud_signal_rate": 0.1977,
+      "margin_pct": 39.9992
+    },
+    {
+      "product_name": "Baseball Cap",
+      "orders": 22171,
+      "revenue": 5035513.0,
+      "profit": 2006928.62,
+      "avg_discount": 8.5583,
+      "return_rate": 0.098,
+      "support_rate": 0.5063,
+      "avg_delivery_days": 7.5041,
+      "avg_rating": 2.9967,
+      "high_fraud_signal_rate": 0.1992,
+      "margin_pct": 39.8555
+    },
+    {
+      "product_name": "Denim Jeans Slim Fit",
+      "orders": 22139,
+      "revenue": 5009172.62,
+      "profit": 2002134.64,
+      "avg_discount": 8.5409,
+      "return_rate": 0.102,
+      "support_rate": 0.4989,
+      "avg_delivery_days": 7.5281,
+      "avg_rating": 2.9983,
+      "high_fraud_signal_rate": 0.198,
+      "margin_pct": 39.9694
+    },
+    {
+      "product_name": "Running Shoes Air Zoom",
+      "orders": 22244,
+      "revenue": 5032736.63,
+      "profit": 2000361.2,
+      "avg_discount": 8.501,
+      "return_rate": 0.099,
+      "support_rate": 0.5047,
+      "avg_delivery_days": 7.542,
+      "avg_rating": 2.9893,
+      "high_fraud_signal_rate": 0.1972,
+      "margin_pct": 39.747
+    },
+    {
+      "product_name": "Casual Sneakers",
+      "orders": 21919,
+      "revenue": 4968713.53,
+      "profit": 1986116.97,
+      "avg_discount": 8.4623,
+      "return_rate": 0.1001,
+      "support_rate": 0.4969,
+      "avg_delivery_days": 7.4561,
+      "avg_rating": 3.0202,
+      "high_fraud_signal_rate": 0.1965,
+      "margin_pct": 39.9725
+    },
+    {
+      "product_name": "Winter Jacket Waterproof",
+      "orders": 21982,
+      "revenue": 4968581.64,
+      "profit": 1977952.07,
+      "avg_discount": 8.4268,
+      "return_rate": 0.1021,
+      "support_rate": 0.5007,
+      "avg_delivery_days": 7.5202,
+      "avg_rating": 3.0005,
+      "high_fraud_signal_rate": 0.2025,
+      "margin_pct": 39.8092
+    }
+  ],
+  "campaigns": [
+    {
+      "campaign_source": "Facebook",
+      "orders": 166791,
+      "revenue": 67223369.96,
+      "profit": 26863414.5,
+      "avg_discount": 8.4928,
+      "return_rate": 0.0985,
+      "support_rate": 0.4994,
+      "avg_delivery_days": 7.502,
+      "avg_rating": 3.001,
+      "high_fraud_signal_rate": 0.1995,
+      "margin_pct": 39.9614
+    },
+    {
+      "campaign_source": "Google Ads",
+      "orders": 166566,
+      "revenue": 67330349.95,
+      "profit": 26834403.21,
+      "avg_discount": 8.5277,
+      "return_rate": 0.1007,
+      "support_rate": 0.4976,
+      "avg_delivery_days": 7.4933,
+      "avg_rating": 3.0017,
+      "high_fraud_signal_rate": 0.1992,
+      "margin_pct": 39.8548
+    },
+    {
+      "campaign_source": "Instagram",
+      "orders": 166323,
+      "revenue": 67304840.51,
+      "profit": 26832177.58,
+      "avg_discount": 8.4999,
+      "return_rate": 0.1009,
+      "support_rate": 0.5011,
+      "avg_delivery_days": 7.5167,
+      "avg_rating": 2.9986,
+      "high_fraud_signal_rate": 0.2004,
+      "margin_pct": 39.8666
+    },
+    {
+      "campaign_source": "Organic",
+      "orders": 167003,
+      "revenue": 67193173.01,
+      "profit": 26829600.33,
+      "avg_discount": 8.4988,
+      "return_rate": 0.0997,
+      "support_rate": 0.4984,
+      "avg_delivery_days": 7.5063,
+      "avg_rating": 2.9983,
+      "high_fraud_signal_rate": 0.1999,
+      "margin_pct": 39.9291
+    },
+    {
+      "campaign_source": "Email",
+      "orders": 166193,
+      "revenue": 67143517.37,
+      "profit": 26804752.95,
+      "avg_discount": 8.4832,
+      "return_rate": 0.1002,
+      "support_rate": 0.4994,
+      "avg_delivery_days": 7.5126,
+      "avg_rating": 2.999,
+      "high_fraud_signal_rate": 0.1986,
+      "margin_pct": 39.9216
+    },
+    {
+      "campaign_source": "Affiliate",
+      "orders": 165845,
+      "revenue": 67090606.2,
+      "profit": 26782464.31,
+      "avg_discount": 8.4978,
+      "return_rate": 0.0993,
+      "support_rate": 0.503,
+      "avg_delivery_days": 7.509,
+      "avg_rating": 3.0001,
+      "high_fraud_signal_rate": 0.1999,
+      "margin_pct": 39.9198
+    }
+  ],
+  "fulfillment": [
+    {
+      "warehouse_location": "Asia-Pacific",
+      "shipping_method": "Economy",
+      "orders": 49975,
+      "revenue": 20069054.33,
+      "profit": 8012244.09,
+      "avg_discount": 8.4619,
+      "return_rate": 0.0975,
+      "support_rate": 0.4975,
+      "avg_delivery_days": 7.4964,
+      "avg_rating": 2.986,
+      "high_fraud_signal_rate": 0.1996,
+      "margin_pct": 39.9234
+    },
+    {
+      "warehouse_location": "Asia-Pacific",
+      "shipping_method": "Express",
+      "orders": 49926,
+      "revenue": 20093435.15,
+      "profit": 8012144.96,
+      "avg_discount": 8.486,
+      "return_rate": 0.1015,
+      "support_rate": 0.4987,
+      "avg_delivery_days": 7.5221,
+      "avg_rating": 2.9903,
+      "high_fraud_signal_rate": 0.1995,
+      "margin_pct": 39.8744
+    },
+    {
+      "warehouse_location": "Asia-Pacific",
+      "shipping_method": "Next Day",
+      "orders": 50156,
+      "revenue": 20290495.19,
+      "profit": 8093482.96,
+      "avg_discount": 8.5236,
+      "return_rate": 0.0986,
+      "support_rate": 0.4991,
+      "avg_delivery_days": 7.5026,
+      "avg_rating": 3.0057,
+      "high_fraud_signal_rate": 0.1984,
+      "margin_pct": 39.8881
+    },
+    {
+      "warehouse_location": "Asia-Pacific",
+      "shipping_method": "Standard",
+      "orders": 50238,
+      "revenue": 20192711.57,
+      "profit": 8048880.55,
+      "avg_discount": 8.4974,
+      "return_rate": 0.0979,
+      "support_rate": 0.499,
+      "avg_delivery_days": 7.4906,
+      "avg_rating": 3.0074,
+      "high_fraud_signal_rate": 0.2003,
+      "margin_pct": 39.8603
+    },
+    {
+      "warehouse_location": "EU-Central",
+      "shipping_method": "Economy",
+      "orders": 49976,
+      "revenue": 20160465.91,
+      "profit": 8045110.97,
+      "avg_discount": 8.5148,
+      "return_rate": 0.1003,
+      "support_rate": 0.5003,
+      "avg_delivery_days": 7.5109,
+      "avg_rating": 2.9906,
+      "high_fraud_signal_rate": 0.1982,
+      "margin_pct": 39.9054
+    },
+    {
+      "warehouse_location": "EU-Central",
+      "shipping_method": "Express",
+      "orders": 50133,
+      "revenue": 20079026.63,
+      "profit": 8023141.89,
+      "avg_discount": 8.4902,
+      "return_rate": 0.0995,
+      "support_rate": 0.5016,
+      "avg_delivery_days": 7.4827,
+      "avg_rating": 3.0019,
+      "high_fraud_signal_rate": 0.1969,
+      "margin_pct": 39.9578
+    },
+    {
+      "warehouse_location": "EU-Central",
+      "shipping_method": "Next Day",
+      "orders": 49992,
+      "revenue": 20255684.87,
+      "profit": 8083777.52,
+      "avg_discount": 8.5588,
+      "return_rate": 0.1021,
+      "support_rate": 0.5006,
+      "avg_delivery_days": 7.4963,
+      "avg_rating": 3.0016,
+      "high_fraud_signal_rate": 0.1991,
+      "margin_pct": 39.9087
+    },
+    {
+      "warehouse_location": "EU-Central",
+      "shipping_method": "Standard",
+      "orders": 49856,
+      "revenue": 20087664.06,
+      "profit": 7999046.71,
+      "avg_discount": 8.4986,
+      "return_rate": 0.1001,
+      "support_rate": 0.5002,
+      "avg_delivery_days": 7.4963,
+      "avg_rating": 3.0003,
+      "high_fraud_signal_rate": 0.2013,
+      "margin_pct": 39.8207
+    },
+    {
+      "warehouse_location": "UK",
+      "shipping_method": "Economy",
+      "orders": 49846,
+      "revenue": 20100997.95,
+      "profit": 8031136.72,
+      "avg_discount": 8.4938,
+      "return_rate": 0.1009,
+      "support_rate": 0.4994,
+      "avg_delivery_days": 7.5076,
+      "avg_rating": 3.0046,
+      "high_fraud_signal_rate": 0.1977,
+      "margin_pct": 39.9539
+    },
+    {
+      "warehouse_location": "UK",
+      "shipping_method": "Express",
+      "orders": 50029,
+      "revenue": 20368464.42,
+      "profit": 8118606.09,
+      "avg_discount": 8.4894,
+      "return_rate": 0.0982,
+      "support_rate": 0.504,
+      "avg_delivery_days": 7.5042,
+      "avg_rating": 2.9952,
+      "high_fraud_signal_rate": 0.2014,
+      "margin_pct": 39.8587
+    },
+    {
+      "warehouse_location": "UK",
+      "shipping_method": "Next Day",
+      "orders": 50194,
+      "revenue": 20254627.75,
+      "profit": 8089565.37,
+      "avg_discount": 8.4735,
+      "return_rate": 0.0991,
+      "support_rate": 0.4966,
+      "avg_delivery_days": 7.5418,
+      "avg_rating": 2.9862,
+      "high_fraud_signal_rate": 0.199,
+      "margin_pct": 39.9393
+    },
+    {
+      "warehouse_location": "UK",
+      "shipping_method": "Standard",
+      "orders": 50077,
+      "revenue": 20130582.08,
+      "profit": 8054184.96,
+      "avg_discount": 8.534,
+      "return_rate": 0.0988,
+      "support_rate": 0.4989,
+      "avg_delivery_days": 7.4887,
+      "avg_rating": 3.0063,
+      "high_fraud_signal_rate": 0.1979,
+      "margin_pct": 40.0097
+    },
+    {
+      "warehouse_location": "USA-East",
+      "shipping_method": "Economy",
+      "orders": 49985,
+      "revenue": 20246353.32,
+      "profit": 8100365.04,
+      "avg_discount": 8.4982,
+      "return_rate": 0.1009,
+      "support_rate": 0.5034,
+      "avg_delivery_days": 7.5109,
+      "avg_rating": 3.0052,
+      "high_fraud_signal_rate": 0.2001,
+      "margin_pct": 40.009
+    },
+    {
+      "warehouse_location": "USA-East",
+      "shipping_method": "Express",
+      "orders": 49928,
+      "revenue": 20099102.18,
+      "profit": 8003241.39,
+      "avg_discount": 8.5208,
+      "return_rate": 0.1004,
+      "support_rate": 0.4982,
+      "avg_delivery_days": 7.4848,
+      "avg_rating": 2.9955,
+      "high_fraud_signal_rate": 0.1989,
+      "margin_pct": 39.8189
+    },
+    {
+      "warehouse_location": "USA-East",
+      "shipping_method": "Next Day",
+      "orders": 49783,
+      "revenue": 20119350.26,
+      "profit": 8020152.2,
+      "avg_discount": 8.4666,
+      "return_rate": 0.0992,
+      "support_rate": 0.5014,
+      "avg_delivery_days": 7.5294,
+      "avg_rating": 2.9978,
+      "high_fraud_signal_rate": 0.2017,
+      "margin_pct": 39.8629
+    },
+    {
+      "warehouse_location": "USA-East",
+      "shipping_method": "Standard",
+      "orders": 49858,
+      "revenue": 20180500.74,
+      "profit": 8031740.84,
+      "avg_discount": 8.5339,
+      "return_rate": 0.1016,
+      "support_rate": 0.4987,
+      "avg_delivery_days": 7.5018,
+      "avg_rating": 2.9931,
+      "high_fraud_signal_rate": 0.1981,
+      "margin_pct": 39.7995
+    },
+    {
+      "warehouse_location": "USA-West",
+      "shipping_method": "Economy",
+      "orders": 49888,
+      "revenue": 20085768.38,
+      "profit": 8006811.33,
+      "avg_discount": 8.5282,
+      "return_rate": 0.1016,
+      "support_rate": 0.5014,
+      "avg_delivery_days": 7.4988,
+      "avg_rating": 3.0086,
+      "high_fraud_signal_rate": 0.203,
+      "margin_pct": 39.8631
+    },
+    {
+      "warehouse_location": "USA-West",
+      "shipping_method": "Express",
+      "orders": 49456,
+      "revenue": 19903137.94,
+      "profit": 7964101.65,
+      "avg_discount": 8.4246,
+      "return_rate": 0.0995,
+      "support_rate": 0.4962,
+      "avg_delivery_days": 7.5401,
+      "avg_rating": 3.0059,
+      "high_fraud_signal_rate": 0.2006,
+      "margin_pct": 40.0143
+    },
+    {
+      "warehouse_location": "USA-West",
+      "shipping_method": "Next Day",
+      "orders": 50272,
+      "revenue": 20339162.59,
+      "profit": 8124168.52,
+      "avg_discount": 8.5272,
+      "return_rate": 0.0997,
+      "support_rate": 0.5003,
+      "avg_delivery_days": 7.526,
+      "avg_rating": 3.0042,
+      "high_fraud_signal_rate": 0.1993,
+      "margin_pct": 39.9435
+    },
+    {
+      "warehouse_location": "USA-West",
+      "shipping_method": "Standard",
+      "orders": 50132,
+      "revenue": 20229271.68,
+      "profit": 8084909.12,
+      "avg_discount": 8.4783,
+      "return_rate": 0.1001,
+      "support_rate": 0.5007,
+      "avg_delivery_days": 7.5014,
+      "avg_rating": 3.0091,
+      "high_fraud_signal_rate": 0.2004,
+      "margin_pct": 39.9664
+    }
+  ],
+  "customer_risk": [
+    {
+      "customer_segment": "VIP",
+      "customers": 3785,
+      "avg_inactivity_risk": 0.5265,
+      "revenue_at_risk": 1525822.71
+    },
+    {
+      "customer_segment": "Regular",
+      "customers": 22464,
+      "avg_inactivity_risk": 0.5098,
+      "revenue_at_risk": 9039644.62
+    },
+    {
+      "customer_segment": "Premium",
+      "customers": 11251,
+      "avg_inactivity_risk": 0.4899,
+      "revenue_at_risk": 4548222.88
+    }
+  ],
+  "forecast": [
+    {
+      "country": "Canada",
+      "category": "Sports",
+      "demand": 160,
+      "forecast": 191.22,
+      "change_pct": 19.51
+    },
+    {
+      "country": "Spain",
+      "category": "Home",
+      "demand": 170,
+      "forecast": 192.35,
+      "change_pct": 13.15
+    },
+    {
+      "country": "Germany",
+      "category": "Electronics",
+      "demand": 176,
+      "forecast": 198.51,
+      "change_pct": 12.79
+    },
+    {
+      "country": "Italy",
+      "category": "Electronics",
+      "demand": 169,
+      "forecast": 190.35,
+      "change_pct": 12.63
+    },
+    {
+      "country": "Netherlands",
+      "category": "Clothing",
+      "demand": 174,
+      "forecast": 194.1,
+      "change_pct": 11.55
+    },
+    {
+      "country": "Germany",
+      "category": "Clothing",
+      "demand": 176,
+      "forecast": 194.13,
+      "change_pct": 10.3
+    },
+    {
+      "country": "Australia",
+      "category": "Home",
+      "demand": 177,
+      "forecast": 194.5,
+      "change_pct": 9.88
+    },
+    {
+      "country": "Netherlands",
+      "category": "Electronics",
+      "demand": 176,
+      "forecast": 192.41,
+      "change_pct": 9.33
+    },
+    {
+      "country": "Spain",
+      "category": "Health",
+      "demand": 175,
+      "forecast": 191.12,
+      "change_pct": 9.21
+    },
+    {
+      "country": "United Kingdom",
+      "category": "Clothing",
+      "demand": 178,
+      "forecast": 193.85,
+      "change_pct": 8.9
+    },
+    {
+      "country": "Belgium",
+      "category": "Health",
+      "demand": 180,
+      "forecast": 194.97,
+      "change_pct": 8.32
+    },
+    {
+      "country": "Germany",
+      "category": "Health",
+      "demand": 180,
+      "forecast": 194.48,
+      "change_pct": 8.04
+    },
+    {
+      "country": "Canada",
+      "category": "Clothing",
+      "demand": 181,
+      "forecast": 192.62,
+      "change_pct": 6.42
+    },
+    {
+      "country": "United Kingdom",
+      "category": "Electronics",
+      "demand": 180,
+      "forecast": 189.27,
+      "change_pct": 5.15
+    },
+    {
+      "country": "United Kingdom",
+      "category": "Health",
+      "demand": 182,
+      "forecast": 191.34,
+      "change_pct": 5.13
+    },
+    {
+      "country": "France",
+      "category": "Health",
+      "demand": 184,
+      "forecast": 193.38,
+      "change_pct": 5.1
+    },
+    {
+      "country": "Australia",
+      "category": "Sports",
+      "demand": 180,
+      "forecast": 189.17,
+      "change_pct": 5.09
+    },
+    {
+      "country": "Italy",
+      "category": "Clothing",
+      "demand": 189,
+      "forecast": 196.97,
+      "change_pct": 4.22
+    },
+    {
+      "country": "United Kingdom",
+      "category": "Sports",
+      "demand": 186,
+      "forecast": 193.3,
+      "change_pct": 3.92
+    },
+    {
+      "country": "France",
+      "category": "Clothing",
+      "demand": 193,
+      "forecast": 198.4,
+      "change_pct": 2.8
+    },
+    {
+      "country": "United States",
+      "category": "Health",
+      "demand": 188,
+      "forecast": 192.83,
+      "change_pct": 2.57
+    },
+    {
+      "country": "Belgium",
+      "category": "Clothing",
+      "demand": 187,
+      "forecast": 191.7,
+      "change_pct": 2.51
+    },
+    {
+      "country": "Netherlands",
+      "category": "Sports",
+      "demand": 186,
+      "forecast": 190.65,
+      "change_pct": 2.5
+    },
+    {
+      "country": "United States",
+      "category": "Home",
+      "demand": 184,
+      "forecast": 188.3,
+      "change_pct": 2.34
+    },
+    {
+      "country": "Italy",
+      "category": "Health",
+      "demand": 195,
+      "forecast": 199.38,
+      "change_pct": 2.25
+    },
+    {
+      "country": "Netherlands",
+      "category": "Health",
+      "demand": 186,
+      "forecast": 189.2,
+      "change_pct": 1.72
+    },
+    {
+      "country": "France",
+      "category": "Home",
+      "demand": 191,
+      "forecast": 193.89,
+      "change_pct": 1.52
+    },
+    {
+      "country": "Germany",
+      "category": "Sports",
+      "demand": 196,
+      "forecast": 196.44,
+      "change_pct": 0.22
+    },
+    {
+      "country": "Spain",
+      "category": "Sports",
+      "demand": 191,
+      "forecast": 190.71,
+      "change_pct": -0.15
+    },
+    {
+      "country": "United States",
+      "category": "Clothing",
+      "demand": 191,
+      "forecast": 189.98,
+      "change_pct": -0.54
+    },
+    {
+      "country": "Belgium",
+      "category": "Home",
+      "demand": 199,
+      "forecast": 195.33,
+      "change_pct": -1.84
+    },
+    {
+      "country": "Australia",
+      "category": "Clothing",
+      "demand": 204,
+      "forecast": 199.6,
+      "change_pct": -2.16
+    },
+    {
+      "country": "Italy",
+      "category": "Sports",
+      "demand": 201,
+      "forecast": 196.37,
+      "change_pct": -2.3
+    },
+    {
+      "country": "Germany",
+      "category": "Home",
+      "demand": 198,
+      "forecast": 190.37,
+      "change_pct": -3.85
+    },
+    {
+      "country": "United States",
+      "category": "Electronics",
+      "demand": 199,
+      "forecast": 190.63,
+      "change_pct": -4.2
+    },
+    {
+      "country": "Spain",
+      "category": "Electronics",
+      "demand": 201,
+      "forecast": 189.47,
+      "change_pct": -5.73
+    },
+    {
+      "country": "France",
+      "category": "Sports",
+      "demand": 206,
+      "forecast": 193.7,
+      "change_pct": -5.97
+    },
+    {
+      "country": "France",
+      "category": "Electronics",
+      "demand": 214,
+      "forecast": 199.92,
+      "change_pct": -6.58
+    },
+    {
+      "country": "Canada",
+      "category": "Electronics",
+      "demand": 195,
+      "forecast": 182.04,
+      "change_pct": -6.64
+    },
+    {
+      "country": "Belgium",
+      "category": "Sports",
+      "demand": 207,
+      "forecast": 192.13,
+      "change_pct": -7.18
+    },
+    {
+      "country": "Belgium",
+      "category": "Electronics",
+      "demand": 207,
+      "forecast": 191.89,
+      "change_pct": -7.3
+    },
+    {
+      "country": "United States",
+      "category": "Sports",
+      "demand": 207,
+      "forecast": 191.16,
+      "change_pct": -7.65
+    },
+    {
+      "country": "Australia",
+      "category": "Electronics",
+      "demand": 208,
+      "forecast": 191.43,
+      "change_pct": -7.97
+    },
+    {
+      "country": "Australia",
+      "category": "Health",
+      "demand": 210,
+      "forecast": 192.78,
+      "change_pct": -8.2
+    },
+    {
+      "country": "Canada",
+      "category": "Health",
+      "demand": 209,
+      "forecast": 189.87,
+      "change_pct": -9.15
+    },
+    {
+      "country": "Spain",
+      "category": "Clothing",
+      "demand": 208,
+      "forecast": 187.58,
+      "change_pct": -9.82
+    },
+    {
+      "country": "Italy",
+      "category": "Home",
+      "demand": 217,
+      "forecast": 193.57,
+      "change_pct": -10.8
+    },
+    {
+      "country": "Canada",
+      "category": "Home",
+      "demand": 216,
+      "forecast": 192.36,
+      "change_pct": -10.94
+    },
+    {
+      "country": "United Kingdom",
+      "category": "Home",
+      "demand": 223,
+      "forecast": 188.48,
+      "change_pct": -15.48
+    },
+    {
+      "country": "Netherlands",
+      "category": "Home",
+      "demand": 228,
+      "forecast": 191.23,
+      "change_pct": -16.13
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "High",
+      "type": "Product quality",
+      "segment": "Blender 1000W",
+      "evidence": "10.2% return rate, 2.99/5 rating, $9,756,137 revenue exposed.",
+      "impact": 997077.17,
+      "action": "Review product quality, listing accuracy, and supplier performance before additional promotion.",
+      "confidence": "High"
+    },
+    {
+      "priority": "High",
+      "type": "Product quality",
+      "segment": "Electric Toothbrush",
+      "evidence": "10.1% return rate, 2.99/5 rating, $9,661,874 revenue exposed.",
+      "impact": 978747.88,
+      "action": "Review product quality, listing accuracy, and supplier performance before additional promotion.",
+      "confidence": "High"
+    },
+    {
+      "priority": "High",
+      "type": "Profit leakage",
+      "segment": "Electronics \u00b7 Germany",
+      "evidence": "$13,876,079 revenue at 39.7% margin with 8.6% average discount.",
+      "impact": 23048.17,
+      "action": "Audit discount and cost rules; test a lower discount band before scaling volume.",
+      "confidence": "High"
+    },
+    {
+      "priority": "High",
+      "type": "Profit leakage",
+      "segment": "Electronics \u00b7 Canada",
+      "evidence": "$13,970,576 revenue at 39.9% margin with 8.5% average discount.",
+      "impact": 7613.96,
+      "action": "Audit discount and cost rules; test a lower discount band before scaling volume.",
+      "confidence": "High"
+    },
+    {
+      "priority": "High",
+      "type": "Profit leakage",
+      "segment": "Home \u00b7 Italy",
+      "evidence": "$8,859,772 revenue at 39.8% margin with 8.5% average discount.",
+      "impact": 5617.1,
+      "action": "Audit discount and cost rules; test a lower discount band before scaling volume.",
+      "confidence": "High"
+    },
+    {
+      "priority": "Medium",
+      "type": "Fulfillment",
+      "segment": "UK \u00b7 Next Day",
+      "evidence": "7.5 average delivery days and 49.7% support-ticket rate.",
+      "impact": 24926.0,
+      "action": "Review carrier SLA and route allocation; prioritize the highest-volume delayed lanes.",
+      "confidence": "Medium"
+    },
+    {
+      "priority": "Medium",
+      "type": "Fulfillment",
+      "segment": "USA-West \u00b7 Express",
+      "evidence": "7.5 average delivery days and 49.6% support-ticket rate.",
+      "impact": 24540.0,
+      "action": "Review carrier SLA and route allocation; prioritize the highest-volume delayed lanes.",
+      "confidence": "Medium"
+    },
+    {
+      "priority": "Medium",
+      "type": "Risk signal",
+      "segment": "Debit Card \u00b7 Mobile",
+      "evidence": "20.1% of orders exceed the synthetic risk-score threshold.",
+      "impact": 13435.0,
+      "action": "Apply step-up review to this combination; validate against real chargeback labels before automation.",
+      "confidence": "Medium"
+    },
+    {
+      "priority": "Medium",
+      "type": "Risk signal",
+      "segment": "Bank Transfer \u00b7 Mobile",
+      "evidence": "20.1% of orders exceed the synthetic risk-score threshold.",
+      "impact": 13355.0,
+      "action": "Apply step-up review to this combination; validate against real chargeback labels before automation.",
+      "confidence": "Medium"
+    },
+    {
+      "priority": "Opportunity",
+      "type": "Demand",
+      "segment": "Sports \u00b7 Canada",
+      "evidence": "Next-week demand is forecast at 191 orders, +19.5% versus the latest week.",
+      "impact": 31.0,
+      "action": "Check stock and campaign capacity before demand arrives.",
+      "confidence": "Model"
+    },
+    {
+      "priority": "Opportunity",
+      "type": "Demand",
+      "segment": "Home \u00b7 Spain",
+      "evidence": "Next-week demand is forecast at 192 orders, +13.2% versus the latest week.",
+      "impact": 22.0,
+      "action": "Check stock and campaign capacity before demand arrives.",
+      "confidence": "Model"
+    }
+  ],
+  "metrics": {
+    "inactivity": {
+      "chosen_model": "logistic_regression",
+      "roc_auc": 0.5318,
+      "pr_auc": 0.009,
+      "recall_at_0_5": 0.5037,
+      "brier_score": 0.2468,
+      "top_decile_lift": 1.5556,
+      "positive_rate": 0.0072,
+      "limitation": "Identifiers are almost unique and repeat behavior is extremely rare. Metrics are reported honestly; this model is a benchmark, not a production retention model."
+    },
+    "demand": {
+      "seasonal_lag4_baseline": {
+        "validation": {
+          "mae": 16.58,
+          "rmse": 20.487,
+          "wape": 8.629,
+          "bias_pct": -0.127
+        },
+        "test": {
+          "mae": 15.964,
+          "rmse": 20.028,
+          "wape": 8.316,
+          "bias_pct": -0.086
+        }
+      },
+      "gradient_boosting": {
+        "validation": {
+          "mae": 11.549,
+          "rmse": 14.474,
+          "wape": 6.011,
+          "bias_pct": -0.485
+        },
+        "test": {
+          "mae": 11.69,
+          "rmse": 14.595,
+          "wape": 6.089,
+          "bias_pct": -0.474
+        }
+      }
+    }
+  },
+  "methodology": {
+    "source": "Synthetic Kaggle global e-commerce dataset, 1,000,123 rows.",
+    "splits": "Chronological train/validation/test splits.",
+    "fraud_note": "Fraud risk is a synthetic score used for triage, not a verified fraud label.",
+    "raw_data_runtime": "The production application uses only compact precomputed artifacts."
+  }
+}

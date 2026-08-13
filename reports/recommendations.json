@@ -1,0 +1,101 @@
+[
+  {
+    "priority": "High",
+    "type": "Product quality",
+    "segment": "Blender 1000W",
+    "evidence": "10.2% return rate, 2.99/5 rating, $9,756,137 revenue exposed.",
+    "impact": 997077.17,
+    "action": "Review product quality, listing accuracy, and supplier performance before additional promotion.",
+    "confidence": "High"
+  },
+  {
+    "priority": "High",
+    "type": "Product quality",
+    "segment": "Electric Toothbrush",
+    "evidence": "10.1% return rate, 2.99/5 rating, $9,661,874 revenue exposed.",
+    "impact": 978747.88,
+    "action": "Review product quality, listing accuracy, and supplier performance before additional promotion.",
+    "confidence": "High"
+  },
+  {
+    "priority": "High",
+    "type": "Profit leakage",
+    "segment": "Electronics \u00b7 Germany",
+    "evidence": "$13,876,079 revenue at 39.7% margin with 8.6% average discount.",
+    "impact": 23048.17,
+    "action": "Audit discount and cost rules; test a lower discount band before scaling volume.",
+    "confidence": "High"
+  },
+  {
+    "priority": "High",
+    "type": "Profit leakage",
+    "segment": "Electronics \u00b7 Canada",
+    "evidence": "$13,970,576 revenue at 39.9% margin with 8.5% average discount.",
+    "impact": 7613.96,
+    "action": "Audit discount and cost rules; test a lower discount band before scaling volume.",
+    "confidence": "High"
+  },
+  {
+    "priority": "High",
+    "type": "Profit leakage",
+    "segment": "Home \u00b7 Italy",
+    "evidence": "$8,859,772 revenue at 39.8% margin with 8.5% average discount.",
+    "impact": 5617.1,
+    "action": "Audit discount and cost rules; test a lower discount band before scaling volume.",
+    "confidence": "High"
+  },
+  {
+    "priority": "Medium",
+    "type": "Fulfillment",
+    "segment": "UK \u00b7 Next Day",
+    "evidence": "7.5 average delivery days and 49.7% support-ticket rate.",
+    "impact": 24926.0,
+    "action": "Review carrier SLA and route allocation; prioritize the highest-volume delayed lanes.",
+    "confidence": "Medium"
+  },
+  {
+    "priority": "Medium",
+    "type": "Fulfillment",
+    "segment": "USA-West \u00b7 Express",
+    "evidence": "7.5 average delivery days and 49.6% support-ticket rate.",
+    "impact": 24540.0,
+    "action": "Review carrier SLA and route allocation; prioritize the highest-volume delayed lanes.",
+    "confidence": "Medium"
+  },
+  {
+    "priority": "Medium",
+    "type": "Risk signal",
+    "segment": "Debit Card \u00b7 Mobile",
+    "evidence": "20.1% of orders exceed the synthetic risk-score threshold.",
+    "impact": 13435.0,
+    "action": "Apply step-up review to this combination; validate against real chargeback labels before automation.",
+    "confidence": "Medium"
+  },
+  {
+    "priority": "Medium",
+    "type": "Risk signal",
+    "segment": "Bank Transfer \u00b7 Mobile",
+    "evidence": "20.1% of orders exceed the synthetic risk-score threshold.",
+    "impact": 13355.0,
+    "action": "Apply step-up review to this combination; validate against real chargeback labels before automation.",
+    "confidence": "Medium"
+  },
+  {
+    "priority": "Opportunity",
+    "type": "Demand",
+    "segment": "Sports \u00b7 Canada",
+    "evidence": "Next-week demand is forecast at 191 orders, +19.5% versus the latest week.",
+    "impact": 31.0,
+    "action": "Check stock and campaign capacity before demand arrives.",
+    "confidence": "Model"
+  },
+  {
+    "priority": "Opportunity",
+    "type": "Demand",
+    "segment": "Home \u00b7 Spain",
+    "evidence": "Next-week demand is forecast at 192 orders, +13.2% versus the latest week.",
+    "impact": 22.0,
+    "action": "Check stock and campaign capacity before demand arrives.",
+    "confidence": "Model"
+  }
+]
