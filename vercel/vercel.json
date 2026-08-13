@@ -1,11 +1,12 @@
 {
-  "version": 2,
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
   "functions": {
-    "api/index.py": { "runtime": "python3.12", "maxDuration": 10 }
+    "api/index.py": { "excludeFiles": "{__pycache__/**,*.pyc}" }
   },
   "rewrites": [
-    { "source": "/api", "destination": "/api/index.py" },
-    { "source": "/api/(.*)", "destination": "/api/index.py" }
+    { "source": "/api", "destination": "/api/index" },
+    { "source": "/api/(.*)", "destination": "/api/index" }
   ],
   "headers": [
     {
@@ -17,4 +18,3 @@
     }
   ]
 }
-
