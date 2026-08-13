@@ -2,6 +2,8 @@
 
 GlobalCommerceIQ is an AI e-commerce decision copilot that turns **1,000,123 international orders** into explainable forecasts, risk signals, and prioritized actions.
 
+**Live application:** [global-commerce-iq.vercel.app](https://global-commerce-iq.vercel.app)
+
 It is designed in the spirit of decision products such as HarvestIQ and FormShift AI: the goal is not another passive dashboard, but a compact intelligence layer that tells an operator what deserves attention and why.
 
 ## Product capabilities
@@ -60,4 +62,3 @@ The active development model context for this build is **Sol**.
 ## License
 
 MIT
-
